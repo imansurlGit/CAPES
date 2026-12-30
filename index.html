@@ -16,22 +16,39 @@
 </head>
 
 <body>
-    <!-- <div class="note">Proposition de site : les actualités et publications présentées sont fictives</div> -->
+    <!-- <div class="note">Proposition de site : les actualités, publications, dates et légendes présentées sont fictives
+    </div> -->
 
+    <div class="barre"><a href="#actualites">Publications</a><a href="#apropos">La Cellule</a><a href="#contact">Nous
+            joindre</a></div>
     <div class="tete-site"><a class="logo" href="#accueil"><img src="images/armoiries.png"
                 alt="Armoiries du Niger">CAPES</a><button class="burger" type="button" data-bs-toggle="collapse"
             data-bs-target="#menu" aria-controls="menu" aria-expanded="false"
             aria-label="Menu"><span></span><span></span><span></span></button>
-        <nav class="menu collapse" id="menu"><a href="#accueil">Accueil</a><a href="#actualites">Actualités</a><a
-                href="#apropos">À propos</a><a href="#contact">Contact</a></nav>
+        <nav class="menu collapse" id="menu"><a href="#accueil"><svg width="18" height="18" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                    <path d="M3 11 12 3l9 8v10h-6v-6H9v6H3z" />
+                </svg>Accueil</a><a href="#apropos"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                    <path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 11v6M12 7.500v.5" />
+                </svg>À propos</a><a href="#actualites"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                    <path d="M4 5h16v15H4zM4 10h16M8 3v4M16 3v4" />
+                </svg>Actualités</a><a href="#galerie"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                    <path d="M3 5h18v14H3zM3 16l5-5 4 4 3-3 6 6" />
+                </svg>Galerie</a><a href="#contact"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                    <path d="M3 5h18v14H3zM3 7l9 6 9-6" />
+                </svg>Contact</a></nav>
     </div>
 
     <main>
         <div class="page" id="p-accueil">
             <div id="une" class="carousel slide carousel-fade">
                 <div class="carousel-inner">
-                    <div class="carousel-item active"><img src="images/pirogues-say.jpg" alt=""
-                            style="object-position:50% 80%">
+                    <div class="carousel-item active"><img src="images/rive-du-niger.jpg" alt=""
+                            style="object-position:50% 48%">
                         <div class="ombre">
                             <div class="container">
                                 <h1>Éclairer les décisions qui engagent l'avenir du Niger</h1>
@@ -40,8 +57,8 @@
                             </div>
                         </div>
                     </div>
-                    <div class="carousel-item "><img src="images/pont-kennedy.jpg" alt=""
-                            style="object-position:50% 60%">
+                    <div class="carousel-item "><img src="images/pirogues-say.jpg" alt=""
+                            style="object-position:50% 78%">
                         <div class="ombre">
                             <div class="container">
                                 <h2 class=grand>Anticiper les tendances, préparer les choix</h2>
@@ -50,7 +67,11 @@
                             </div>
                         </div>
                     </div>
-                </div>
+                </div><button class="carousel-control-prev" type="button" data-bs-target="#une"
+                    data-bs-slide="prev"><span class="carousel-control-prev-icon" aria-hidden="true"></span><span
+                        class="visually-hidden">Image précédente</span></button><button class="carousel-control-next"
+                    type="button" data-bs-target="#une" data-bs-slide="next"><span class="carousel-control-next-icon"
+                        aria-hidden="true"></span><span class="visually-hidden">Image suivante</span></button>
                 <div class="carousel-indicators"><button type="button" data-bs-target="#une" data-bs-slide-to="0"
                         class="active" aria-label="Image 1"></button><button type="button" data-bs-target="#une"
                         data-bs-slide-to="1" class="" aria-label="Image 2"></button></div>
@@ -139,7 +160,7 @@
                                 </div>
                             </article>
                             <article class="vig">
-                                <div class="vig-img"><img src="images/rive-du-niger.jpg" alt="Illustration"
+                                <div class="vig-img"><img src="images/pont-kennedy.jpg" alt="Illustration"
                                         style="object-position:center"><span class="play"
                                         aria-hidden="true"></span><span class="genre">Capsule vidéo</span></div>
                                 <div class="p-3">
@@ -714,15 +735,73 @@
                 </div>
             </div>
         </div>
+        <div class="page" id="p-galerie">
+            <div class="container entete">
+                <h1>Galerie</h1>
+                <p>La Cellule en images : terrain, ateliers et économie.</p>
+            </div>
+            <section class="pt-3">
+                <div class="container">
+                    <div class="d-flex flex-wrap justify-content-center gap-2 mb-4"><button type="button"
+                            class="btn btn-contour actif" data-g="">Tout</button><button type="button"
+                            class="btn btn-contour" data-g="Terrain">Terrain</button><button type="button"
+                            class="btn btn-contour" data-g="Ateliers">Ateliers</button><button type="button"
+                            class="btn btn-contour" data-g="Économie">Économie</button></div>
+                    <div class="row g-3">
+                        <div class="col-6 col-lg-8 photo" data-cat="Terrain"><button type="button" class="tirage"
+                                data-bs-toggle="modal" data-bs-target="#vue"><img src="images/rive-du-niger.jpg"
+                                    alt="Mission de terrain sur les berges du Niger"><span><strong>Mission de terrain
+                                        sur les berges du Niger</strong><small>Niamey, mars 2026</small></span></button>
+                        </div>
+                        <div class="col-6 col-lg-4 photo" data-cat="Terrain"><button type="button" class="tirage"
+                                data-bs-toggle="modal" data-bs-target="#vue"><img src="images/pirogues-say.jpg"
+                                    alt="Enquête sur les échanges fluviaux"><span><strong>Enquête sur les échanges
+                                        fluviaux</strong><small>Say, mai 2026</small></span></button></div>
+                        <div class="col-6 col-lg-4 photo" data-cat="Ateliers"><button type="button" class="tirage"
+                                data-bs-toggle="modal" data-bs-target="#vue"><img src="images/reunion.jpg"
+                                    alt="Réunion de travail"><span><strong>Réunion de travail</strong><small>Niamey,
+                                        juin 2026</small></span></button></div>
+                        <div class="col-6 col-lg-4 photo" data-cat="Économie"><button type="button" class="tirage"
+                                data-bs-toggle="modal" data-bs-target="#vue"><img src="images/pont-kennedy.jpg"
+                                    alt="Étude sur les flux de transport"><span><strong>Étude sur les flux de
+                                        transport</strong><small>Pont Kennedy, septembre 2026</small></span></button>
+                        </div>
+                        <div class="col-6 col-lg-4 photo" data-cat="Terrain"><button type="button" class="tirage"
+                                data-bs-toggle="modal" data-bs-target="#vue"><img src="images/fleuve-niger.jpg"
+                                    alt="Observation de la crue du fleuve"><span><strong>Observation de la crue du
+                                        fleuve</strong><small>Niamey, octobre 2026</small></span></button></div>
+                        <div class="col-6 col-lg-4 photo" data-cat="Ateliers">
+                            <div class="tirage vide">Photo d'atelier à venir</div>
+                        </div>
+                        <div class="col-6 col-lg-4 photo" data-cat="Terrain">
+                            <div class="tirage vide">Photo de terrain à venir</div>
+                        </div>
+                        <div class="col-6 col-lg-4 photo" data-cat="Économie">
+                            <div class="tirage vide">Photo de marché à venir</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
     </main>
 
     <footer>
         <div>Cellule d'Analyses Prospectives et d'Études Stratégiques<br>Cabinet du Premier Ministre, Niamey</div>
         <div>République du Niger</div>
-        <div class="credits">Photos : Vincent van Zeijst (Say), NigerTZai (pont Kennedy), Abdelsalam Soumaïla, CC BY 2.0
-            (fleuve), Luciadecartagena, CC BY-SA 3.0 (rive). Photos du Cabinet : provisoires, source à confirmer. Titres
-            et illustrations des actualités fictifs, à remplacer.</div>
+        <div class="credits">Photos (couleurs retouchées) : Vincent van Zeijst (Say), NigerTZai (pont Kennedy),
+            Abdelsalam Soumaïla, CC BY 2.0 (fleuve), Luciadecartagena, CC BY-SA 3.0 (rive). Photos du Cabinet :
+            provisoires, source à confirmer. Titres et illustrations des actualités fictifs, à remplacer.</div>
     </footer>
+    <div class="modal fade" id="vue" tabindex="-1" aria-label="Photo en grand">
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <p class="modal-title fw-semibold mb-0"></p><button type="button" class="btn-close"
+                        data-bs-dismiss="modal" aria-label="Fermer"></button>
+                </div><img class="img-fluid" src="images/rive-du-niger.jpg" alt="">
+            </div>
+        </div>
+    </div>
     <script src="vendor/bootstrap.bundle.min.js"></script>
     <script src="js/script.js"></script>
 </body>
